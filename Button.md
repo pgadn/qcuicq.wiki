@@ -18,7 +18,18 @@ Simple button component.
 ```
 <Button
  size="sm"
- text="Save"
+ text="I Agree"
+ onClick={() => console.log("SAVED !")}
+/>
+
+<Button
+ text="I Agree"
+ onClick={() => console.log("SAVED !")}
+/>
+
+<Button
+ size="lg"
+ text="I Agree"
  onClick={() => console.log("SAVED !")}
 />
 ```
