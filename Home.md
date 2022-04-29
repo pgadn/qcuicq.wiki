@@ -4,6 +4,11 @@ The library was originally developed for the sole purpose of separating custom U
 
 However, as it turns out, any React app may also use this library if they are looking for simple UI component library to integrate into their project - something less complicated, more straightforward beginner library.
 
+### Minimum Requirements:
+* [React](https://www.npmjs.com/package/react/v/17.0.1) ^17.0.1
+* [React DOM](https://www.npmjs.com/package/react-dom/v/17.0.2) ^17.0.2
+* [React Hook Form](https://www.npmjs.com/package/react-hook-form/v/7.29.0) ^7.29.0
+
 > Reminder:
 >
 > While this library is already being implemented in our PGAN website project, we consider this library, at the moment of this writing, as _**experimental**_. The library is still missing other UI components that we want to make available, and several changes may still be pushed regularly to add new components, and further improve and/or address possible issues of existing components and implementations.
