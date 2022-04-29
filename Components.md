@@ -1,5 +1,5 @@
 ## Input
-#### [Button](https://github.com/pgadn/qcuicq/wiki/Component---Button)
+#### [Button](https://github.com/pgadn/qcuicq/wiki/Button)
 #### TextInput
 #### TextMask
 
