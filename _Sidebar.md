@@ -22,3 +22,4 @@
             1. [CardFooter](https://github.com/pgadn/qcuicq/wiki/CardFooter)
             1. [CardHeaader](https://github.com/pgadn/qcuicq/wiki/CardHeaader)
             1. [CardImage](https://github.com/pgadn/qcuicq/wiki/CardImage)
+3. [Developers](https://github.com/pgadn/qcuicq/wiki/Developers)
