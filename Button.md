@@ -33,6 +33,7 @@ Simple button component.
  onClick={() => console.log("SAVED !")}
 />
 ```
+The above example will result to the following:
 
 [[/assets/img/button/small.png|Small Button]]
 [[/assets/img/button/medium.png|Medium Button]]
