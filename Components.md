@@ -1,16 +1,12 @@
 ## Data Display
 1. [Typography](https://github.com/pgadn/qcuicq/wiki/Typography)
 
-***
-
 ## Input
 1. Button
     1. [Button](https://github.com/pgadn/qcuicq/wiki/Button)
 2. Text
     1. [TextMask](https://github.com/pgadn/qcuicq/wiki/TextMask)
     2. [TextInput](https://github.com/pgadn/qcuicq/wiki/TextInput)
-
-***
 
 ## Navigation
 1. Stepper
@@ -19,8 +15,6 @@
     3. [StepLabel](https://github.com/pgadn/qcuicq/wiki/StepLabel)
     4. [Stepper](https://github.com/pgadn/qcuicq/wiki/Stepper)
     5. [StepContext](https://github.com/pgadn/qcuicq/wiki/StepContext)
-
-***
 
 ## Surface
 1. Card
