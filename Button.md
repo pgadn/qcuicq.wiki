@@ -6,7 +6,7 @@ Simple button component.
 |---|---|---|---|
 | disabled  | `bool`  | false  | If `true`, component is disabled.  |
 | name  | `string`  |   | Provides a name to the button element  |
-| size  | `string` <sub>[sm, md, lg]</sub>  | md  | Sets the button size.  |
+| size  | `string` <br /><sub>options: [sm, md, lg]</sub>  | md  | Sets the button size.  |
 | style  | `object`  |   | Adds additional styles.  |
 | text  | `string`  | string  | Sets the button text.  |
 | type  | `string`  | button  | Sets the button type.  |
