@@ -1,5 +1,7 @@
 Simple button component.
 
+## Props
+
 | Name  | Type  | Default  | Description  |
 |---|---|---|---|
 | disabled  | `bool`  | false  | If `true`, component is disabled.  |
