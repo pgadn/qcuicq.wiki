@@ -41,3 +41,17 @@ For details on how our project is managed, see `rollup.config.js` file located i
 > We do not just bundle the project anytime based on our individual convenience. We must follow some sort of protocol and schedule for when to execute the build command, and we only bundle when all updates from developers are ready for publishing to NPM.
 >
 > This makes sure that the version we publish contains working changes and features intended for particular release.
+
+# Publishing to NPM
+
+Once project is built successfully using rollup, it can now be published to NPM. Once ready, publish to NPM using the command below:
+
+```
+$ npm publish
+```
+
+> **REMINDER**
+>
+> NPM requires OAuth to make changes to your project's NPM repository (i.e. publishing updates). The best way to verify activities is by using an authenticator. Ask the team for the authenticator QR code and register it to your preferred authenticator app. **Google Authenticator** ([Android](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=en&gl=US), [iPhone/iPad](https://apps.apple.com/us/app/google-authenticator/id388497605)) is recommended.
+>
+> Also, in order to perform the `publish` command, you must have [npm CLI](https://docs.npmjs.com/cli/v8/) installed, and must be logged in to our NPM account. Ask the team for the login credentials.
