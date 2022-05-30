@@ -52,6 +52,6 @@ $ npm publish
 
 > **REMINDER**
 >
-> NPM requires OAuth to make changes to your project's NPM repository (i.e. publishing updates). The best way to verify activities is by using an authenticator. Ask the team for the authenticator QR code and register it to your preferred authenticator app. **Google Authenticator** ([Android](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=en&gl=US), [iPhone/iPad](https://apps.apple.com/us/app/google-authenticator/id388497605)) is recommended.
+> NPM requires OAuth to make changes to our project's NPM repository (i.e. publishing updates). The best way to verify activities is by using an authenticator. Ask the team for the authenticator QR code and register it to your preferred authenticator app. **Google Authenticator** ([Android](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=en&gl=US), [iPhone/iPad](https://apps.apple.com/us/app/google-authenticator/id388497605)) is recommended.
 >
 > Also, in order to perform the `publish` command, you must have [npm CLI](https://docs.npmjs.com/cli/v8/) installed, and must be logged in to our NPM account. Ask the team for the login credentials.
